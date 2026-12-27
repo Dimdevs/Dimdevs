@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dimdevs&label=Profile%20views&color=0e75b6&style=flat" alt="dimdevs" /> </p>
 
-- 🔭 I’m currently working on **[Hijau Digital Internasional](https://hijaudigital.com/)**
+- 🔭 I’m currently working on **[Sentuh Digital Teknologi](https://sentuh.id/)**
 
 - 🌱 I’m currently learning **[Exenesia](https://exenesia.com/)**
 
